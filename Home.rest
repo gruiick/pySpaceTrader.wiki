@@ -8,8 +8,25 @@ UI Changes:
 * Trading Tab
     align all elements to left
 
+* News Tab
+    newspaper cost 2Cr
+    like ol'System info:
+    - name, size, techlevel, gov, resources
+    + police (few, many?)
+    + pirates (few, many?)
+
+    include Commander Status ?
+    - skils
+    - time == turns
+    - reputation
+    - police record(s)
+    - difficulty (easy, medium, difficult)
+    - Quest(s)
 
 Core changes:
 =============
 
 add a 'Bob' planet in constants.
+
+mercenary for hire (skills, salary)
+
