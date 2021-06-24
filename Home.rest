@@ -29,7 +29,5 @@ See https://github.com/blind-coder/SpaceTrader/tree/master/SpaceTrader/src/main/
 Core changes:
 =============
 
-add a 'Bob' planet in constants.
-
 mercenary for hire (skills, salary)
 
