@@ -1,0 +1,15 @@
+====
+TODO
+====
+
+UI Changes:
+===========
+
+* Trading Tab
+    align all elements to left
+
+
+Core changes:
+=============
+
+add a 'Bob' planet in constants.
