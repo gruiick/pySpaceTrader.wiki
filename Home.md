@@ -12,7 +12,7 @@
 > * + pirates (few, many?)
 
 * include Commander Status in News Tab? or in Captain info?
-> * skils
+> * skills
 > * time == turns
 > * reputation
 > * police record(s)
