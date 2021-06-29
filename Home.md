@@ -1,8 +1,12 @@
-# TODO
+# TODO & Memory Pad
 
+"I have no memory but a wiki."
 
 ## UI Changes:
 
+* Shipyard Tab
+> * "something" for gadgets, weapons, shields and extra-cargo
+> * display properly, buy/sell item(s)
 
 * News Tab
 > * newspaper cost 2Cr
@@ -24,5 +28,7 @@ See https://github.com/blind-coder/SpaceTrader/tree/master/SpaceTrader/src/main/
 
 ## Core changes:
 
-mercenary for hire (skills, salary)
+
+* mercenary for hire (skills, salary)
+* gather/dump cargo after victorious space fight (msgBox?)
 
