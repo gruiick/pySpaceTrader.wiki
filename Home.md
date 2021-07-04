@@ -9,8 +9,9 @@
 > * display properly, buy/sell item(s)
 
 * News Tab
-> * newspaper cost 2Cr
 > * like ol'System info:
+> * Galactic News (Free of charges) / Local News (<- newspaper)
+> * local newspaper cost 2Cr
 > * name, size, techlevel, gov, resources
 > * + police (few, many?)
 > * + pirates (few, many?)
@@ -28,7 +29,7 @@ See https://github.com/blind-coder/SpaceTrader/tree/master/SpaceTrader/src/main/
 
 ## Core changes:
 
-
+* keep turn somewhere (Captain? Univers?)
 * mercenary for hire (skills, salary)
 * gather/dump cargo after victorious space fight (msgBox?)
 
